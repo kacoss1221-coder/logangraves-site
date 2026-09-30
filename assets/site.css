@@ -280,6 +280,8 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 .site-footer { background: var(--ink); color: #b9c2cf; padding: var(--s7) 0 var(--s6); border-top: 1px solid rgba(255,255,255,0.14); font-size: 0.875rem; }
 .site-footer .wrap { display: grid; gap: var(--s3); }
 .site-footer .f-name { color: var(--paper); }
+.site-footer .f-credit { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.site-footer .f-credit:hover { color: var(--paper); }
 .f-tile { display: inline-flex; align-self: start; justify-self: start; background: var(--concrete); padding: 10px 12px; border-radius: var(--r-sm); margin-bottom: var(--s3); }
 .site-footer .f-tile img { height: 40px; width: auto; }
 
