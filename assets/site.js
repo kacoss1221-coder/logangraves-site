@@ -6,7 +6,7 @@
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var hasIO = "IntersectionObserver" in window;
 
-  /* Count-ups: the HTML holds the exact PDF figure. We animate from zero and
+  /* Count-ups: the HTML holds the exact figure. We animate from zero and
      always finish by writing that exact original text back. */
   function parse(text) {
     var m = text.match(/^([^\d]*)([\d,]*\.?\d+)(.*)$/);
