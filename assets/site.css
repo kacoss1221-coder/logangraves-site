@@ -3,7 +3,7 @@
   --concrete: #e6e4e0;
   --concrete-2: #dcd9d3;
   --paper: #ffffff;
-  --ink: #1b2e4b;          /* his PDF's navy: figures, heads, text */
+  --ink: #1b2e4b;          /* navy: figures, heads, text */
   --ink-soft: #4a5566;     /* secondary text, 6.1:1 on concrete */
   --rule: rgba(27, 46, 75, 0.22);
   --accent: #7a1e2b;       /* burgundy: CTA, section numerals, active nav */
@@ -40,7 +40,7 @@ h1, h2, h3 { margin: 0; font-weight: 400; }
 
 .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 var(--gutter); }
 
-/* Spaced caps, echoing his letter-spaced PDF labels */
+/* Spaced caps */
 .caps { font: 600 0.75rem/1.4 var(--body); letter-spacing: 0.2em; text-transform: uppercase; }
 
 /* Buttons */
