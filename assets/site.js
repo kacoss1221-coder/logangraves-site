@@ -88,4 +88,13 @@
     }, { rootMargin: "-45% 0px -50% 0px" });
     Object.keys(map).forEach(function (id) { var s = document.getElementById(id); if (s) nio.observe(s); });
   }
+  /* Client-strip links open a collapsed case before jumping to it */
+  function openTarget() {
+    var id = location.hash.slice(1); if (!id) return;
+    var el = document.getElementById(id); if (!el) return;
+    var d = el.tagName === "DETAILS" ? el : el.closest("details");
+    if (d && !d.open) { d.open = true; el.scrollIntoView(); }
+  }
+  window.addEventListener("hashchange", openTarget);
+  openTarget();
 })();
